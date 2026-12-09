@@ -414,7 +414,7 @@
 
 ## Dart
 
-*   [chaos-zhu/easynode](https://github.com/chaos-zhu/easynode) - \[开源申请计划- chainreactors]
+*   [chaos-zhu/easynode](https://github.com/chaos-zhu/easynode) - 一个多功能Linux服务器终端面板(webSSH\&webSFTP\&RDP)
 
 ## C\#
 
