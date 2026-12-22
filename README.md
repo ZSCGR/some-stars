@@ -34,7 +34,7 @@
 
 ## C++
 
-*   [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
+*   [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
 *   [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
 
