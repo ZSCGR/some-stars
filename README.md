@@ -46,7 +46,7 @@
 
 *   [hitokoto-osc/hitokoto-api](https://github.com/hitokoto-osc/hitokoto-api) - hitokoto api currently used in offical online service
 
-*   [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - A coding agent for open models like Kimi K3.1 and GLM 5.3
+*   [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) - Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 
 ## C++
 
